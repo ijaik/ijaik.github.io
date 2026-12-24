@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jai Kumar Badetiya — Resume</title>
+    <style>
+      @page {
+        size: A4;
+        margin: 10.5mm 13mm;
+      }
+      :root {
+        --ink: #17191a;
+        --body: #2e3234;
+        --muted: #555e63;
+        --accent: #ce2f17;
+        --rule: #d4d7d9;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        background: #ffffff;
+        color: var(--ink);
+        font-family: "Segoe UI", "IBM Plex Sans", Arial, Helvetica, sans-serif;
+        font-size: 9.1pt;
+        line-height: 1.36;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .page {
+        max-width: 182mm;
+        margin: 0 auto;
+        padding: 0;
+      }
+      @media screen {
+        body {
+          background: #f0f1ee;
+          padding: 24px 16px;
+        }
+        .page {
+          background: #ffffff;
+          padding: 12mm 14mm;
+          box-shadow: 0 12px 36px rgba(11, 12, 13, 0.12);
+        }
+      }
+      a {
+        color: var(--ink);
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      header {
+        border-bottom: 2px solid var(--ink);
+        padding-bottom: 7pt;
+        margin-bottom: 9.5pt;
+      }
+      h1 {
+        margin: 0 0 2pt 0;
+        font-size: 20.5pt;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        line-height: 1.1;
+        color: var(--ink);
+      }
+      .headline {
+        margin: 0 0 4pt 0;
+        font-size: 9.7pt;
+        font-weight: 600;
+        color: var(--accent);
+      }
+      .contact {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 3pt 11pt;
+        font-size: 8.6pt;
+        color: var(--body);
+      }
+      .contact span,
+      .contact a {
+        white-space: nowrap;
+      }
+      .sep {
+        color: var(--muted);
+        user-select: none;
+      }
+      section {
+        margin-bottom: 9.5pt;
+      }
+      section:last-child {
+        margin-bottom: 0;
+      }
+      h2 {
+        margin: 0 0 4.5pt 0;
+        font-size: 8.8pt;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--ink);
+        border-bottom: 1px solid var(--rule);
+        padding-bottom: 2pt;
+      }
+      p {
+        margin: 0;
+        color: var(--body);
+      }
+      .entry {
+        margin-bottom: 7pt;
+      }
+      .entry:last-child {
+        margin-bottom: 0;
+      }
+      .entry-top {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 10pt;
+      }
+      .entry-title {
+        font-size: 9.8pt;
+        font-weight: 700;
+        color: var(--ink);
+      }
+      .entry-sub {
+        font-size: 8.8pt;
+        color: var(--muted);
+        font-weight: 500;
+      }
+      .entry-date {
+        font-size: 8.5pt;
+        color: var(--muted);
+        white-space: nowrap;
+        font-variant-numeric: tabular-nums;
+      }
+      .entry-date a {
+        color: var(--accent);
+        font-weight: 600;
+      }
+      .entry-meta {
+        margin-top: 1.5pt;
+        font-size: 8.3pt;
+        color: var(--muted);
+      }
+      .entry-meta a {
+        color: var(--accent);
+        font-weight: 500;
+      }
+      .stack-line {
+        margin-top: 1pt;
+        font-size: 8.1pt;
+        color: var(--muted);
+        font-style: italic;
+      }
+      ul {
+        margin: 3pt 0 0 0;
+        padding-left: 13pt;
+        color: var(--body);
+      }
+      li {
+        margin-bottom: 2pt;
+        padding-left: 1pt;
+      }
+      li:last-child {
+        margin-bottom: 0;
+      }
+      .note {
+        margin-top: 6.5pt;
+        padding: 4.5pt 8pt;
+        border: 1px solid var(--rule);
+        border-radius: 3px;
+        background: #f6f7f4;
+        font-size: 8.1pt;
+        color: var(--muted);
+      }
+      .skills-list {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      .skills-list li {
+        margin-bottom: 3pt;
+        padding-left: 0;
+        font-size: 8.8pt;
+      }
+      .skills-list li:last-child {
+        margin-bottom: 0;
+      }
+      .skills-list strong {
+        color: var(--ink);
+      }
+      .scores {
+        margin-top: 2.5pt;
+        font-size: 8.5pt;
+        color: var(--body);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <header>
+        <h1>Jai Kumar Badetiya</h1>
+        <p class="headline">
+          Aspiring Full-Stack Web Developer &middot; BCA Graduate (2026)
+        </p>
+        <div class="contact">
+          <span>Jaipur, Rajasthan, India</span>
+          <span class="sep">|</span>
+          <a href="mailto:fghijaik@gmail.com">fghijaik@gmail.com</a>
+          <span class="sep">|</span>
+          <a href="https://ijaik.github.io">ijaik.github.io</a>
+          <span class="sep">|</span>
+          <a href="https://github.com/ijaik">github.com/ijaik</a>
+          <span class="sep">|</span>
+          <a href="https://www.linkedin.com/in/ijaik">linkedin.com/in/ijaik</a>
+        </div>
+      </header>
+      <section aria-labelledby="sec-summary">
+        <h2 id="sec-summary">Summary</h2>
+        <p>
+          BCA graduate (May 2026) currently completing a Full Stack Web
+          Development course at WsCube Tech, Jaipur. Focused on building
+          practical, clean software across web, Android, and developer tooling.
+          Ships real, deployed projects using modern AI-assisted development
+          workflows while actively strengthening core full-stack fundamentals.
+        </p>
+      </section>
+      <section aria-labelledby="sec-education">
+        <h2 id="sec-education">Education &amp; Training</h2>
+        <div class="entry">
+          <div class="entry-top">
+            <div>
+              <span class="entry-title">Full Stack Web Development Course</span>
+              <span class="entry-sub"> &mdash; WsCube Tech, Jaipur</span>
+            </div>
+            <span class="entry-date">In Progress</span>
+          </div>
+          <p class="entry-meta">
+            Hands-on training focused on strengthening independent full-stack
+            web development fundamentals.
+          </p>
+        </div>
+        <div class="entry">
+          <div class="entry-top">
+            <div>
+              <span class="entry-title"
+                >Bachelor of Computer Applications (BCA)</span
+              >
+              <span class="entry-sub">
+                &mdash; University of Technology, Jaipur</span
+              >
+            </div>
+            <span class="entry-date">May 2023 &ndash; May 2026</span>
+          </div>
+          <p class="scores">
+            Yearly CGPA: 1st Year <strong>6.63</strong> (615/1000) &middot; 2nd
+            Year <strong>6.66</strong> (616/1000) &middot; Final Year
+            <strong>7.02</strong> (735/1000) &middot; Aggregate:
+            <strong>65.53%</strong> (1966/3000)
+          </p>
+        </div>
+      </section>
+      <section aria-labelledby="sec-projects">
+        <h2 id="sec-projects">Projects</h2>
+        <div class="entry">
+          <div class="entry-top">
+            <div>
+              <span class="entry-title">momented</span>
+              <span class="entry-sub">
+                &mdash; Photography Journal &amp; Public Wallpaper API</span
+              >
+            </div>
+            <span class="entry-date">
+              <a href="https://momented.vercel.app">Live</a> &middot;
+              <a href="https://github.com/ijaik/momented">GitHub</a>
+            </span>
+          </div>
+          <p class="stack-line">
+            Next.js 16, React 19, TypeScript, Tailwind CSS v4, Supabase,
+            Cloudinary, Upstash Redis
+          </p>
+          <ul>
+            <li>
+              Built and deployed an editorial photography gallery organized by
+              curated collections, composition rules, visual series, and monthly
+              timelines, with displayed camera EXIF metadata.
+            </li>
+            <li>
+              Exposed a CORS-enabled public wallpaper API
+              (<code>/api/v1/photos/random</code>) with orientation filters, CDN
+              redirects, rate limiting, and interactive documentation at
+              <code>/developers</code>.
+            </li>
+            <li>
+              Added a password-protected studio CMS with signed direct uploads
+              to Cloudinary, integrated with <em>imagepressor</em> to compress
+              photos in the browser before upload while keeping EXIF data.
+            </li>
+          </ul>
+        </div>
+        <div class="entry">
+          <div class="entry-top">
+            <div>
+              <span class="entry-title">PlayPal</span>
+              <span class="entry-sub">
+                &mdash; Open-Source Android YouTube Music Player (v1.0.3,
+                GPL-3.0)</span
+              >
+            </div>
+            <span class="entry-date">
+              <a href="https://ijaik.github.io/PlayPal/">Site</a> &middot;
+              <a href="https://github.com/ijaik/PlayPal">GitHub</a>
+            </span>
+          </div>
+          <p class="stack-line">
+            Expo, React Native, Kotlin (NewPipe module), SQLite, Uniwind
+            (Tailwind CSS v4), GitHub Actions
+          </p>
+          <ul>
+            <li>
+              Shipped an ad-free, guest-first Android music player requiring no
+              login or backend server, distributed as split APKs (<code
+                >arm64-v8a</code
+              >
+              / <code>armeabi-v7a</code>) via GitHub Releases with in-app update
+              checks.
+            </li>
+            <li>
+              Includes mood-based discovery, synced lyrics (LRCLIB),
+              drag-to-reorder queues, offline downloads, local
+              playlists/history, background media controls, and a managed LRU
+              audio cache.
+            </li>
+            <li>
+              Designed an adaptive monochrome UI that transitions from a phone
+              bottom bar to a tablet navigation rail and two-column Now Playing
+              layout.
+            </li>
+          </ul>
+        </div>
+        <div class="entry">
+          <div class="entry-top">
+            <div>
+              <span class="entry-title">imagepressor</span>
+              <span class="entry-sub">
+                &mdash; Zero-Dependency Browser Image Compression Library
+                (v0.2.4, MIT)</span
+              >
+            </div>
+            <span class="entry-date">
+              <a href="https://ijaik.github.io/imagepressor/">Demo</a> &middot;
+              <a href="https://www.npmjs.com/package/imagepressor">npm</a>
+              &middot;
+              <a href="https://github.com/ijaik/imagepressor">GitHub</a>
+            </span>
+          </div>
+          <p class="stack-line">
+            TypeScript, Web Workers, OffscreenCanvas, JPEG/WebP Metadata, Bun
+          </p>
+          <ul>
+            <li>
+              Published a lightweight (~6 KB min+gzip) npm package that
+              compresses and resizes JPEG, PNG, and WebP images entirely
+              client-side with zero runtime dependencies and no server uploads.
+            </li>
+            <li>
+              Runs processing off the main thread via Web Workers (with
+              fallback), preserves camera EXIF and Display P3 color profiles,
+              and includes anti-expansion guards to prevent larger outputs.
+            </li>
+            <li>
+              Shipped an interactive browser playground on GitHub Pages and
+              integrated the library into <em>momented</em> for live image
+              uploads.
+            </li>
+          </ul>
+        </div>
+        <p class="note">
+          <strong>Development note:</strong> These projects were planned,
+          directed, tested, and shipped using AI-assisted development workflows
+          (code generation, debugging, and iteration), alongside ongoing
+          foundational training.
+        </p>
+      </section>
+      <section aria-labelledby="sec-skills">
+        <h2 id="sec-skills">Technical Skills</h2>
+        <ul class="skills-list">
+          <li>
+            <strong>Web &amp; UI:</strong> HTML, CSS, JavaScript, TypeScript,
+            React, Tailwind CSS, Next.js (working knowledge), Responsive Design
+          </li>
+          <li>
+            <strong>Basics &amp; Project Exposure:</strong> Expo / React Native,
+            Kotlin (Expo module), Supabase (PostgreSQL), SQLite, Cloudinary,
+            Upstash Redis, Web Workers, Vite, Bun, Git &amp; GitHub Actions,
+            REST APIs
+          </li>
+          <li>
+            <strong>Workflow &amp; Deployment:</strong> AI-assisted development
+            (prompting, debugging, code review, testing), Vercel, GitHub Pages,
+            npm publishing, EAS Cloud builds
+          </li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>
